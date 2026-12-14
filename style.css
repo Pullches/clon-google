@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 15px 20px;
+    text-align: right;
+}
+
+a {
+    color: #202124;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 15px;
+}
+
+.apps {
+    font-size: 20px;
+    color: #5f6368;
+    margin-left: 15px;
+}
+
+.perfil {
+    border-radius: 50%;
+    background-color: #1a73e8;
+    color: white;
+    padding: 7px 11px;
+    margin-left: 15px;
+}
+
+main {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.logo {
+    font-size: 80px;
+    color: #4285f4;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+#buscador {
+    width: 500px;
+    padding: 12px 20px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    font-size: 16px;
+}
+
+.botones {
+    margin-top: 25px;
+}
+
+button {
+    background-color: #f8f9fa;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    padding: 10px 16px;
+    margin: 0 4px;
+    font-size: 14px;
+    color: #3c4043;
+}
+
+footer {
+    background-color: #f2f2f2;
+    margin-top: 150px;
+    font-size: 14px;
+    color: #70757a;
+}
+
+.pais {
+    margin: 0;
+    padding: 15px 30px;
+    border-bottom: 1px solid #dadce0;
+}
+
+.enlaces {
+    padding: 15px 15px;
+}
